@@ -50,7 +50,7 @@ const storage = multer.memoryStorage();
 const upload = multer({ storage: storage });
 
 // 7. Routes
-app.use('/api/ai', upload.any(), aiRoutes);
+app.use('/api/ai/sop', upload.any(), aiRoutes);
 
 // 8. Health Check Route
 app.get('/', (req, res) => {
